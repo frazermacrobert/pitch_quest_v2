@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>scarlettabbott • Pitch Quest</title>
+  <link rel="icon" href="assets/favicon.png" sizes="32x32" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="dot"></div>
+      <span>scarlettabbott • Pitch Quest</span>
+    </div>
+    <button id="themeToggle" class="ghost" aria-label="Toggle dark mode">Dark</button>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="card">
+      <div class="hud">
+        <div class="health">
+          <img src="assets/heart.svg" class="heart" alt="" aria-hidden="true" />
+          <div class="bar">
+            <div class="bar-fill" id="healthFill" style="width: 100%"></div>
+          </div>
+          <div class="hp" id="hpText">100</div>
+        </div>
+        <div class="progress" id="progressText">Round 1 / 7</div>
+      </div>
+      <div id="stage"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for rapid prototyping — no data collected. © scarlettabbott</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
